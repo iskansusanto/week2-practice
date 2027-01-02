@@ -27,6 +27,7 @@ Because the operational export is uncleaned, the notebook explicitly defines and
 File: `kirim_cepat_delivery_events.csv` (synthetic data)
 Size: 27,387 rows
 Timeframe:1 June – 30 August 2026 (13 weeks), timestamps in WIB
+Link download : https://drive.google.com/file/d/1HTonbg2vpr0LnBQVKGySeXBVfVnfCTQf/view?usp=drive_link
 
 ---
 
